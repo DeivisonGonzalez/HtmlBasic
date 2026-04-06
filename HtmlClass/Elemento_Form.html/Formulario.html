@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElementoForm</title>
+</head>
+<body>
+    <h1>Cadastro para testar shampoo</h1>
+    <form action="">
+        <label for="nome">Nome:</label>
+        <input type="text" name="name" id="nome_usuario">
+        <br><br>
+        <label for="numero">Telefone:</label>
+        <input type="number" name="telefone" id="contato_usuario">
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email_usuario">
+        <br><br>
+
+<p><strong>Cidade:</strong></p>
+        <input type="radio" name="Localidade:" id="cid_1">
+        <label for="">Alvorada</label>
+<br>
+        <input type="radio" name="Localidade:" id="cid_2">
+        <label for="">Canoas</label>
+<br>
+        <input type="radio" name="Localidade:" id="cid_3">
+        <label for="">Gravataí</label>
+<br>
+        <input type="radio" name="Localidade:" id="cid_4">
+        <label for="">Porto Alegre</label>
+
+        <p>Unidades do IOS:</p>
+        <input type="checkbox" name="Ass_Bra" id="assis">
+        <label for="">Assis Brasil</label>
+        <br>
+        <input type="checkbox" name="Cen" id="centro">
+        <label for="">Centro</label>
+        <br>
+        <input type="checkbox" name="P_Areia" id="passo areia">
+        <label for="">Passo da Areia</label>
+
+        <p><strong>Cursos:</strong></p>
+
+        <select name="Lista_Cursos" id="curso">
+            <option value ="cursos" disabled selected hidden>Selecione o curso</option>
+        <option value="desenvolvimento">Dev. Web </option>
+        <option value="suporte">Suporte T.I</option>
+        <option value="arp">Adm. ERP</option>
+        <option value="pbi">Power B.I</option>
+    </select>
+        <br>
+        <br>
+        <label for="feedback">Sugestões, elogios e críticas.</label>
+    <br>
+    <textarea name="" id="feedback" placeholder="Deixe aqui seu comentário:" cols="25" rows="15" required minlength="2"></textarea>
+    <br>
+    <br>
+
+        <input type="submit" value="Enviar">
+
+
+
+    </form>
+</body>
+</html>
